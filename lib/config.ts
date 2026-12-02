@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   tagline: "Bespoke Resin Art & Sculptural Surfaces",
   description:
     "Mini Blocks — contemporary epoxy resin paintings, ocean seascapes, mineral geodes, and bespoke sculptural decor handcrafted by independent artist Ruchik Chaudhari.",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://ruchikchaudhari.art",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://miniblocks-in.pages.dev",
   whatsappNumber: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919737820380").replace(/[^\d]/g, ""),
   email: process.env.NEXT_PUBLIC_ARTIST_EMAIL || "studio@ruchikchaudhari.art",
   instagramUrl: process.env.NEXT_PUBLIC_INSTAGRAM_URL || "https://instagram.com/miniblocks.in",
