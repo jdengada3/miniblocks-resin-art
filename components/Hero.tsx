@@ -10,9 +10,9 @@ export function Hero() {
 
   return (
     <section className="paper-grain relative overflow-hidden border-b border-[#202020]/10 bg-[#F7F4EE]">
-      <div className="mx-auto max-w-7xl px-6 pb-16 pt-8 lg:px-12 lg:pb-24 lg:pt-12">
+      <div className="mx-auto max-w-7xl px-6 pb-14 pt-6 lg:px-12 lg:pb-16 lg:pt-8">
         {/* Top Monograph Strip */}
-        <div className="mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-[#202020]/10 pb-4 text-[10px] uppercase tracking-[0.26em] text-[#5A5751]">
+        <div className="mb-8 flex flex-wrap items-center justify-between gap-3 border-b border-[#202020]/10 pb-3.5 text-[10px] uppercase tracking-[0.26em] text-[#5A5751]">
           <span>
             {SITE_CONFIG.studioTitle} — Curated Monograph
           </span>
@@ -101,8 +101,9 @@ export function Hero() {
               </div>
 
               {/* Museum plaque caption inside frame */}
-              <div className="mt-3.5 flex flex-wrap items-center justify-between gap-3 px-1 text-xs text-[#5A5751]">
+              <div className="mt-3 flex flex-wrap items-center justify-start gap-4 px-1 text-xs text-[#5A5751]">
                 <span>Handcrafted Memory Blocks &amp; Resin Art — Vadodara</span>
+                <span className="text-[#B69A65]" aria-hidden="true">·</span>
                 <Link
                   href="/shop/"
                   className="font-medium uppercase tracking-[0.16em] text-[#202020] underline decoration-[#B69A65] underline-offset-4 transition-colors hover:text-[#B69A65]"

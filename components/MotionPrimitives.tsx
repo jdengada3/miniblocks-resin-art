@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
-import { useRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 
 interface RevealProps {
   children: ReactNode;
@@ -86,6 +86,7 @@ export function ParallaxFrame({
 }
 
 export function ScrollProgressBar() {
+  const [mounted, setMounted] = useState(false);
   const prefersReduced = useReducedMotion();
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
@@ -94,7 +95,11 @@ export function ScrollProgressBar() {
     restDelta: 0.001,
   });
 
-  if (prefersReduced) return null;
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted || prefersReduced) return null;
 
   return (
     <motion.div
