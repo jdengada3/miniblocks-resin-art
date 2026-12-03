@@ -40,7 +40,7 @@ export const ARTWORKS: Artwork[] = [
       "Handcrafted square resin plaque featuring Baby Ganesha framed with crushed translucent crystal chips and gold leaf accents.",
     description:
       "Small in size, huge in blessings. This devotional keepsake pairs a serene Baby Ganesha illustration on a warm cream base with a border of crushed translucent amber crystals and delicate gold leaf detailing—crafted for home temples and gifting.",
-    images: ["/images/collection-geode.jpg", "/images/artwork-detail-1.jpg"],
+    images: ["/images/collection-geode.jpg"],
     dimensions: "Custom sizes available on request",
     materials: "Archival clear epoxy resin, crushed translucent stone chips, 24k gold leaf accents",
     colorPalette: ["Cream White", "Peach Gold", "Amber Crystal"],
@@ -63,7 +63,7 @@ export const ARTWORKS: Artwork[] = [
       "Crystal-clear spherical resin paperweight encapsulating a preserved deep red rose.",
     description:
       "A little weight that lifts your mood. Each sphere suspends a real preserved red rose in crystal-clear, bubble-free resin—turning a fleeting bloom into a timeless desk or shelf keepsake.",
-    images: ["/images/artwork-detail-1.jpg", "/images/collection-decor.jpg"],
+    images: ["/images/artwork-detail-1.jpg"],
     dimensions: "Standard paperweight sphere (custom sizes on request)",
     materials: "Optical-grade clear epoxy resin, preserved natural red rose",
     colorPalette: ["Crystal Clear", "Deep Crimson"],
@@ -86,7 +86,7 @@ export const ARTWORKS: Artwork[] = [
       "Scalloped pastel pink and white marbled resin plaque embedding a personal photograph, dried blooms, seashells, pearls, and gold foil.",
     description:
       "A bond too special to fade—turned into timeless art. Designed to preserve cherished memories, this scalloped keepsake combines soft marbled resin with your personal photograph, dried flowers, miniature seashells, faux pearls, and gold foil.",
-    images: ["/images/collection-custom.jpg", "/images/collection-decor.jpg"],
+    images: ["/images/collection-custom.jpg"],
     dimensions: "Coaster / tabletop display size (optional display stand)",
     materials: "Epoxy resin, archival photo print, dried flowers, seashells, faux pearls, gold foil",
     colorPalette: ["Pastel Pink", "Warm White", "Gold Foil", "Natural Shell"],
@@ -109,7 +109,7 @@ export const ARTWORKS: Artwork[] = [
       "Translucent amber-red and teal-blue heart-shaped resin blocks encapsulating tiny dried rosebuds and leaves.",
     description:
       "Because every heart tells a story. Hand-poured in translucent jewel tones, these pocket-sized heart keepsakes preserve delicate dried rosebuds and botanical leaves.",
-    images: ["/images/collection-abstract.jpg", "/images/collection-ocean.jpg"],
+    images: ["/images/collection-abstract.jpg"],
     dimensions: "Mini heart paperweight",
     materials: "Translucent tinted epoxy resin, dried rosebuds, botanical leaves",
     colorPalette: ["Amber Red", "Teal Blue", "Botanical Green"],
@@ -132,7 +132,7 @@ export const ARTWORKS: Artwork[] = [
       "Clear resin globe mounted on a lotus-petal stand and dark marbled base, embedding a gold trishul, script, and floral petals.",
     description:
       "When faith turns into timeless art. A luminous clear resin sphere resting on a sculpted lotus-petal stand and gilded dark marbled base, encapsulating a gold-toned trishul, Vihat Maa lettering, and delicate dried petals.",
-    images: ["/images/collection-geode.jpg", "/images/collection-custom.jpg"],
+    images: ["/images/collection-geode.jpg"],
     dimensions: "Sphere with lotus-petal stand and square base",
     materials: "Clear epoxy resin, gold-toned trishul & script, dried floral petals, shimmer",
     colorPalette: ["Crystal Clear", "Obsidian Marble", "Metallic Gold", "Magenta Petal"],
@@ -155,7 +155,7 @@ export const ARTWORKS: Artwork[] = [
       "Geometric faceted clear resin heart preserving a deep purple rose with stem, gold leaf flakes, and gilded outer edges.",
     description:
       "Turn your memories into timeless art. Cut with architectural facets that catch ambient light, this clear resin heart preserves a whole dried purple-burgundy rose alongside suspended gold leaf flakes.",
-    images: ["/images/collection-custom.jpg", "/images/artwork-detail-1.jpg"],
+    images: ["/images/collection-custom.jpg"],
     dimensions: "Tabletop faceted heart block",
     materials: "Optical epoxy resin, preserved rose with stem & leaves, metallic gold leaf",
     colorPalette: ["Crystal Clear", "Burgundy Purple", "Metallic Gold"],
@@ -201,7 +201,7 @@ export const ARTWORKS: Artwork[] = [
       "Upright clear rectangular resin block preserving a dried rose, pearl beads, gold leaf flakes, and custom date lettering.",
     description:
       "Little block, big story. A sleek upright memory block preserving a single dried rose, delicate white pearl accents, suspended gold leaf, and your milestone date in gold script.",
-    images: ["/images/artwork-detail-1.jpg", "/images/collection-custom.jpg"],
+    images: ["/images/artwork-detail-1.jpg"],
     dimensions: "Upright rectangular block",
     materials: "Clear epoxy resin, preserved rose, faux pearls, gold leaf, custom date script",
     colorPalette: ["Crystal Clear", "Deep Rose", "Pearl White", "Gold Leaf"],
@@ -224,7 +224,7 @@ export const ARTWORKS: Artwork[] = [
       "Clear rectangular mini resin blocks preserving upright dried flowers on a dark base, personalized with metallic script names.",
     description:
       "Dripping in creativity—thoughtful personalized keepsakes where each miniature block holds an upright dried bloom anchored in a deep charcoal base and finished with custom metallic script.",
-    images: ["/images/collection-abstract.jpg", "/images/collection-decor.jpg"],
+    images: ["/images/collection-abstract.jpg"],
     dimensions: "Mini rectangular keepsake block (individual or gifting sets)",
     materials: "Clear epoxy resin, dark pigmented base, dried botanical flowers, metallic script",
     colorPalette: ["Crystal Clear", "Charcoal Base", "Floral Pastels", "Gold & Silver"],
