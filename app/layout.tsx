@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
     images: [
       {
-        url: "/images/hero-ocean-triptych.png",
+        url: "/images/hero-ocean-triptych.jpg",
         width: 1440,
         height: 900,
         alt: "Aegean Silence Resin Art by Ruchik Chaudhari",

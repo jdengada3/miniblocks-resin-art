@@ -57,8 +57,8 @@ export function Hero() {
           >
             <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#E9E1D5]">
               <img
-                src="/images/hero-ocean-triptych.png"
-                alt="Aegean Silence ocean resin art triptych by Ruchik Chaudhari displayed on a warm ivory gallery wall"
+                src="/images/hero-ocean-triptych.jpg"
+                alt="Handcrafted ocean and 24k gold leaf resin triptych by Mini Blocks displayed on a warm ivory gallery wall"
                 className="h-full w-full object-cover"
               />
             </div>

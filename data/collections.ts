@@ -16,7 +16,7 @@ export const COLLECTIONS: Collection[] = [
     subtitle: "Coastal Depth & Seafoam Lacing",
     description:
       "Multi-layered translucent seascapes capturing the stillness of deep water and the kinetic grace of breaking tide.",
-    image: "/images/collection-ocean.png",
+    image: "/images/collection-ocean.jpg",
     alt: "Ocean Resin Art by Ruchik Chaudhari showing translucent turquoise layers and white seafoam lacing",
   },
   {
@@ -26,7 +26,7 @@ export const COLLECTIONS: Collection[] = [
     subtitle: "Fluid Pigments & Metallic Veining",
     description:
       "Organic movement suspended in glass-clear resin, pairing warm ivory and charcoal tones with 24k gold-leaf accents.",
-    image: "/images/collection-abstract.png",
+    image: "/images/collection-abstract.jpg",
     alt: "Abstract Resin Art featuring warm ivory, charcoal, and muted gold veining",
   },
   {
@@ -36,7 +36,7 @@ export const COLLECTIONS: Collection[] = [
     subtitle: "Crystalline Strata & Raw Quartz",
     description:
       "Sculptural wall works inspired by geological formations, combining hand-placed quartz crystals with mineral resin strata.",
-    image: "/images/collection-geode.png",
+    image: "/images/collection-geode.jpg",
     alt: "Geode Resin Art wall sculpture with quartz crystals and champagne gold strata",
   },
   {
@@ -46,7 +46,7 @@ export const COLLECTIONS: Collection[] = [
     subtitle: "Functional Timepieces",
     description:
       "Minimalist luxury wall clocks poured on seasoned birch panels, finished with silent sweep movements and brushed brass hands.",
-    image: "/images/collection-clocks.png",
+    image: "/images/collection-clocks.jpg",
     alt: "Minimalist charcoal and gold resin wall clock with brushed brass hands",
   },
   {
@@ -56,7 +56,7 @@ export const COLLECTIONS: Collection[] = [
     subtitle: "Tactile Objects for Living Spaces",
     description:
       "Hand-poured serving trays, organic coaster sets, and sculptural table accents crafted for serene everyday rituals.",
-    image: "/images/collection-decor.png",
+    image: "/images/collection-decor.jpg",
     alt: "Handcrafted warm ivory and gold-edged resin serving tray and coaster set",
   },
   {
@@ -66,7 +66,7 @@ export const COLLECTIONS: Collection[] = [
     subtitle: "Bespoke Commissions",
     description:
       "One-of-one artworks tailored to your architecture, wall proportions, and interior color palette.",
-    image: "/images/collection-custom.png",
+    image: "/images/collection-custom.jpg",
     alt: "Bespoke champagne gold and pearl white resin diptych commissioned for a minimalist living room",
   },
 ];

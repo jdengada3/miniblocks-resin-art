@@ -133,8 +133,8 @@ export default function HomePage() {
               <Reveal delay={0.1}>
                 <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#2c2a27]">
                   <img
-                    src="/images/collection-custom.png"
-                    alt="Bespoke champagne gold and pearl white resin diptych commission"
+                    src="/images/collection-custom.jpg"
+                    alt="Bespoke floral and gold leaf resin keepsake commission"
                     loading="lazy"
                     className="h-full w-full object-cover"
                   />
