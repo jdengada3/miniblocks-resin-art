@@ -73,8 +73,8 @@ export default function CustomOrdersPage() {
           <ImageCurtain>
             <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#E9E1D5]">
               <img
-                src="/images/collection-custom.png"
-                alt="Custom champagne gold and pearl white resin diptych commissioned for a residence"
+                src="/images/collection-custom.jpg"
+                alt="Custom floral and gold leaf resin keepsake commissioned for a collector"
                 className="h-full w-full object-cover"
               />
             </div>

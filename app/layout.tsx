@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/WhatsAppButton";
 import { LiveCatalogProvider } from "@/components/LiveCatalogProvider";
+import { ScrollProgressBar } from "@/components/MotionPrimitives";
 import { SITE_CONFIG } from "@/lib/config";
 
 const cormorant = Cormorant_Garamond({
@@ -98,6 +99,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
         <LiveCatalogProvider>
+          <ScrollProgressBar />
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />

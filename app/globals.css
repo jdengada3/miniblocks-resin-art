@@ -3,6 +3,7 @@
 @theme {
   --color-ivory: #f7f4ee;
   --color-charcoal: #202020;
+  --color-obsidian: #151412;
   --color-beige: #e9e1d5;
   --color-gold: #b69a65;
   --color-gold-dark: #977b47;
@@ -30,7 +31,7 @@
   }
 
   ::selection {
-    background-color: rgba(182, 154, 101, 0.25);
+    background-color: rgba(182, 154, 101, 0.28);
     color: #202020;
   }
 
@@ -44,9 +45,34 @@
   }
 }
 
+/* Tactile fine-art paper texture overlay */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* Exhibition marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
 /* Subtle editorial scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 7px;
 }
 
 ::-webkit-scrollbar-track {
@@ -64,5 +90,8 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
   }
 }

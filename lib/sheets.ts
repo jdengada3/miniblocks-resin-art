@@ -171,7 +171,7 @@ export async function fetchLiveArtworks(): Promise<{
         .split("|")
         .map(normalizeImageUrl)
         .filter(Boolean);
-      const images = rawImages.length > 0 ? rawImages : ["/images/collection-abstract.png"];
+      const images = rawImages.length > 0 ? rawImages : ["/images/collection-abstract.jpg"];
 
       const priceStr = get("price").replace(/[^\d.]/g, "");
       const parsedPrice = priceStr ? Number(priceStr) : 0;

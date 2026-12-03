@@ -67,8 +67,8 @@ export default function AboutPage() {
           <ImageCurtain>
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#E9E1D5]">
               <img
-                src="/images/artist-studio.png"
-                alt="Ruchik Chaudhari studio workbench with resin artwork in progress"
+                src="/images/artist-studio.jpg"
+                alt="Mini Blocks studio workbench with resin artwork in progress"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -136,16 +136,16 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 gap-4 lg:col-span-7">
             <div className="aspect-[4/5] overflow-hidden bg-[#E9E1D5]">
               <img
-                src="/images/artwork-detail-1.png"
-                alt="Macro detail of layered resin and gold leaf"
+                src="/images/artwork-detail-1.jpg"
+                alt="Macro detail of layered resin, preserved petals, and 24k gold leaf"
                 loading="lazy"
                 className="h-full w-full object-cover"
               />
             </div>
             <div className="aspect-[4/5] overflow-hidden bg-[#E9E1D5]">
               <img
-                src="/images/artwork-detail-2.png"
-                alt="Framed resin artwork installed in a quiet interior"
+                src="/images/collection-custom.jpg"
+                alt="Handcrafted floral and gold foil resin keepsake displayed on a brass stand"
                 loading="lazy"
                 className="h-full w-full object-cover"
               />

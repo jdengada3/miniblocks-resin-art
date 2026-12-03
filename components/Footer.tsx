@@ -112,11 +112,17 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#202020]/10 pt-8 text-xs text-[#5A5751] sm:flex-row sm:items-center">
-          <p>
-            &copy; {year} {SITE_CONFIG.studioTitle} by {SITE_CONFIG.artistName}. All rights reserved.
+        <div className="mt-16 border-t border-[#202020]/10 pt-10">
+          <p className="font-serif text-[clamp(2.75rem,8vw,6.5rem)] leading-none tracking-[-0.03em] text-[#202020]/10 select-none">
+            MINI BLOCKS
           </p>
-          <p className="tracking-wide">Handcrafted Original Resin Artworks</p>
+          <div className="mt-6 flex flex-col items-start justify-between gap-4 text-xs text-[#5A5751] sm:flex-row sm:items-center">
+            <p>
+              &copy; {year} {SITE_CONFIG.studioTitle} by {SITE_CONFIG.artistName}. All rights
+              reserved.
+            </p>
+            <p className="tracking-wide">Handcrafted Original Resin Artworks · Vadodara</p>
+          </div>
         </div>
       </div>
     </footer>
